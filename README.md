@@ -7,6 +7,7 @@ address and bring their saved progress along. No game code or private code belon
 |---|---|
 | `/ImmaniVerse/` | `immaniverse-app.web.app` |
 | `/super-city/`, `/ImmaniCraft/`, `/playtopia/` | The same game inside ImmaniVerse |
+| `/super-seller/` | `super-seller-app.web.app` (has its own files in that folder) |
 
 - `move/carry-keys.js`: which saves may move. Must match `carry-keys.js` in the ImmaniVerse repo.
 - `move/move.js`: reads the saves and hands them to `arrive.html` at the new address. It never changes or deletes them.

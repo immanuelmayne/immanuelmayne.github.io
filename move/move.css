@@ -1,0 +1,13 @@
+*{box-sizing:border-box}
+html{scrollbar-width:thin;scrollbar-color:#6a55c9 transparent}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:20px;background:radial-gradient(120% 80% at 50% 0,#2a1a5e,#070818 70%);color:#f3f2ff;font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center}
+main{width:min(440px,100%);background:#141633;border:1px solid #ffffff26;border-radius:20px;padding:30px 24px}
+.pic{font-size:56px;line-height:1.1}
+h1{margin:10px 0 8px;font-size:1.5rem;line-height:1.25}
+p{margin:0 0 14px;color:#c8c5ee}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{flex:1 1 160px;min-height:48px;display:grid;place-items:center;padding:10px 14px;border-radius:12px;border:1px solid #ffffff33;background:#ffffff14;color:#f3f2ff;font:700 1rem system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none;cursor:pointer}
+.btn.main{background:linear-gradient(90deg,#9ad8ff,#c7a6ff);color:#0b0b25;border-color:transparent}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:no-preference){.fly{animation:fly 1.6s ease-in-out infinite alternate}@keyframes fly{to{transform:translateY(-10px)}}}

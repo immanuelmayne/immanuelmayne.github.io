@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Super Academy has moved</title>
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#2b59c3">
+  <link rel="canonical" href="https://super-academy-app.web.app/">
+  <style>
+*{box-sizing:border-box}
+html{scrollbar-width:thin;scrollbar-color:#4f8ff7 transparent}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:20px;background:linear-gradient(#7fd3ff,#bdeaff);color:#2b2d42;font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center}
+main{width:min(440px,100%);background:#fffaf0;border:4px solid #fff;box-shadow:0 8px 0 #0002;border-radius:20px;padding:30px 24px}
+.pic{font-size:56px;line-height:1.1}
+h1{margin:10px 0 8px;font-size:1.5rem;line-height:1.25}
+p{margin:0 0 14px;color:#4a4e69}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{flex:1 1 160px;min-height:48px;display:grid;place-items:center;padding:10px 14px;border-radius:12px;border:2px solid #d6c7a6;background:#fff;color:#2b2d42;font:700 1rem system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none;cursor:pointer}
+.btn.main{background:#1f8a50;color:#fff;border-color:transparent}
+.btn:focus-visible{outline:3px solid #2b59c3;outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:no-preference){.fly{animation:fly 1.6s ease-in-out infinite alternate}@keyframes fly{to{transform:translateY(-10px)}}}
+</style>
+</head>
+<body>
+  <main aria-live="polite">
+    <div class="pic fly" id="pic" aria-hidden="true">🚀</div>
+    <h1 id="t">Super Academy has moved!</h1>
+    <p id="d">Taking you there, with your progress…</p>
+    <div class="row" id="row" hidden></div>
+    <noscript><p>Super Academy is now at <a class="btn main" href="https://super-academy-app.web.app/">super-academy-app.web.app</a></p></noscript>
+  </main>
+  <script src="/super-academy/carry-keys.js"></script>
+  <script src="/super-academy/move.js"></script>
+</body>
+</html>

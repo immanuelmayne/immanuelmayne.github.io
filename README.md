@@ -6,6 +6,7 @@ address and bring their saved progress along. No game code or private code belon
 | Old address | New address |
 |---|---|
 | `/ImmaniVerse/` | `immaniverse-app.web.app` |
+| `/city-builder/` | `citybuilder-app.web.app` (shows once Pages is off on the city-builder repo) |
 | `/super-city/`, `/ImmaniCraft/`, `/playtopia/` | The same game inside ImmaniVerse |
 | `/super-seller/` | `super-seller-app.web.app` (has its own files in that folder) |
 
